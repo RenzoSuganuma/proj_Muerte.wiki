@@ -1,1 +1,1 @@
-Welcome to the proj_Muerte wiki!
+# 2025年度末リリースが目標のタイトルです
